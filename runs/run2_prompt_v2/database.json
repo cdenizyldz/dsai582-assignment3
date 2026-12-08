@@ -1,0 +1,267 @@
+[
+ {
+  "id": "F01",
+  "type": "faculty",
+  "name": "Sofia Haddad",
+  "title": "Professor",
+  "department": "Electrical Engineering",
+  "research_area": "power electronics",
+  "office": "D-343",
+  "email": "sofia.haddad@ktu.example",
+  "joined_year": 2008
+ },
+ {
+  "id": "F02",
+  "type": "faculty",
+  "name": "Tomas Whitlock",
+  "title": "Professor",
+  "department": "Mathematics",
+  "research_area": "probability theory",
+  "office": "C-167",
+  "email": "tomas.whitlock@ktu.example",
+  "joined_year": 2016
+ },
+ {
+  "id": "F03",
+  "type": "faculty",
+  "name": "Helena Okafor",
+  "title": "Assistant Professor",
+  "department": "Physics",
+  "research_area": "astroparticle physics",
+  "office": "B-467",
+  "email": "helena.okafor@ktu.example",
+  "joined_year": 2012
+ },
+ {
+  "id": "F04",
+  "type": "faculty",
+  "name": "Ingrid Tanaka",
+  "title": "Associate Professor",
+  "department": "Mathematics",
+  "research_area": "numerical analysis",
+  "office": "C-444",
+  "email": "ingrid.tanaka@ktu.example",
+  "joined_year": 2020
+ },
+ {
+  "id": "F05",
+  "type": "faculty",
+  "name": "Yuki Demirtas",
+  "title": "Professor",
+  "department": "Electrical Engineering",
+  "research_area": "signal processing",
+  "office": "D-241",
+  "email": "yuki.demirtas@ktu.example",
+  "joined_year": 2023
+ },
+ {
+  "id": "F06",
+  "type": "faculty",
+  "name": "Baran Novak",
+  "title": "Assistant Professor",
+  "department": "Molecular Biology",
+  "research_area": "synthetic biology",
+  "office": "F-375",
+  "email": "baran.novak@ktu.example",
+  "joined_year": 2022
+ },
+ {
+  "id": "F07",
+  "type": "faculty",
+  "name": "Noor Aydemir",
+  "title": "Associate Professor",
+  "department": "Electrical Engineering",
+  "research_area": "wireless communication",
+  "office": "D-474",
+  "email": "noor.aydemir@ktu.example",
+  "joined_year": 2021
+ },
+ {
+  "id": "F08",
+  "type": "faculty",
+  "name": "Marcus Lindqvist",
+  "title": "Professor",
+  "department": "Molecular Biology",
+  "research_area": "genome editing",
+  "office": "F-248",
+  "email": "marcus.lindqvist@ktu.example",
+  "joined_year": 2016
+ },
+ {
+  "id": "F09",
+  "type": "faculty",
+  "name": "Elif Karaca",
+  "title": "Associate Professor",
+  "department": "Computer Engineering",
+  "research_area": "distributed systems",
+  "office": "A-279",
+  "email": "elif.karaca@ktu.example",
+  "joined_year": 2010
+ },
+ {
+  "id": "F10",
+  "type": "faculty",
+  "name": "Leila Petrakis",
+  "title": "Professor",
+  "department": "Industrial Engineering",
+  "research_area": "queueing theory",
+  "office": "E-219",
+  "email": "leila.petrakis@ktu.example",
+  "joined_year": 2013
+ },
+ {
+  "id": "C01",
+  "type": "course",
+  "code": "IE 336",
+  "title": "Operations Research",
+  "instructor_id": "F10",
+  "instructor_name": "Leila Petrakis",
+  "credits": 3,
+  "semester": "Fall"
+ },
+ {
+  "id": "C02",
+  "type": "course",
+  "code": "PHYS 435",
+  "title": "Quantum Mechanics",
+  "instructor_id": "F03",
+  "instructor_name": "Helena Okafor",
+  "credits": 3,
+  "semester": "Spring"
+ },
+ {
+  "id": "C03",
+  "type": "course",
+  "code": "PHYS 372",
+  "title": "Statistical Physics",
+  "instructor_id": "F03",
+  "instructor_name": "Helena Okafor",
+  "credits": 4,
+  "semester": "Fall"
+ },
+ {
+  "id": "C04",
+  "type": "course",
+  "code": "MATH 497",
+  "title": "Real Analysis",
+  "instructor_id": "F04",
+  "instructor_name": "Ingrid Tanaka",
+  "credits": 3,
+  "semester": "Fall"
+ },
+ {
+  "id": "C05",
+  "type": "course",
+  "code": "CMPE 561",
+  "title": "Database Systems",
+  "instructor_id": "F09",
+  "instructor_name": "Elif Karaca",
+  "credits": 4,
+  "semester": "Fall"
+ },
+ {
+  "id": "C06",
+  "type": "course",
+  "code": "MATH 364",
+  "title": "Linear Algebra",
+  "instructor_id": "F04",
+  "instructor_name": "Ingrid Tanaka",
+  "credits": 3,
+  "semester": "Fall"
+ },
+ {
+  "id": "C07",
+  "type": "course",
+  "code": "EE 401",
+  "title": "Control Systems",
+  "instructor_id": "F01",
+  "instructor_name": "Sofia Haddad",
+  "credits": 4,
+  "semester": "Spring"
+ },
+ {
+  "id": "C08",
+  "type": "course",
+  "code": "IE 495",
+  "title": "Engineering Economics",
+  "instructor_id": "F10",
+  "instructor_name": "Leila Petrakis",
+  "credits": 3,
+  "semester": "Spring"
+ },
+ {
+  "id": "C09",
+  "type": "course",
+  "code": "CMPE 248",
+  "title": "Machine Learning",
+  "instructor_id": "F09",
+  "instructor_name": "Elif Karaca",
+  "credits": 3,
+  "semester": "Fall"
+ },
+ {
+  "id": "C10",
+  "type": "course",
+  "code": "BIO 220",
+  "title": "Biochemistry",
+  "instructor_id": "F06",
+  "instructor_name": "Baran Novak",
+  "credits": 3,
+  "semester": "Fall"
+ },
+ {
+  "id": "P01",
+  "type": "project",
+  "title": "Smart Scheduling of Urban Bus Fleets",
+  "pi_id": "F10",
+  "pi_name": "Leila Petrakis",
+  "funding_agency": "National Science Fund",
+  "start_year": 2025,
+  "duration_years": 2,
+  "budget_usd": 780000
+ },
+ {
+  "id": "P02",
+  "type": "project",
+  "title": "Topological Methods for Climate Data",
+  "pi_id": "F02",
+  "pi_name": "Tomas Whitlock",
+  "funding_agency": "Ministry of Industry",
+  "start_year": 2024,
+  "duration_years": 3,
+  "budget_usd": 900000
+ },
+ {
+  "id": "P03",
+  "type": "project",
+  "title": "Adaptive Robotics for Precision Agriculture",
+  "pi_id": "F09",
+  "pi_name": "Elif Karaca",
+  "funding_agency": "Horizon Europe",
+  "start_year": 2023,
+  "duration_years": 4,
+  "budget_usd": 340000
+ },
+ {
+  "id": "P04",
+  "type": "project",
+  "title": "Quantum Sensors for Earthquake Early Warning",
+  "pi_id": "F03",
+  "pi_name": "Helena Okafor",
+  "funding_agency": "Marmara Development Agency",
+  "start_year": 2021,
+  "duration_years": 4,
+  "budget_usd": 770000
+ },
+ {
+  "id": "P05",
+  "type": "project",
+  "title": "Drought-Resistant Wheat through Gene Screening",
+  "pi_id": "F06",
+  "pi_name": "Baran Novak",
+  "funding_agency": "TUBITAK",
+  "start_year": 2020,
+  "duration_years": 4,
+  "budget_usd": 630000
+ }
+]

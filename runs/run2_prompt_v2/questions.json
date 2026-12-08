@@ -1,0 +1,626 @@
+{
+ "train": [
+  {
+   "question": "What is the research area of the instructor of Engineering Economics?",
+   "answer": "queueing theory",
+   "domain": "research_area",
+   "hops": 2,
+   "gold": [
+    "CALL search(\"Engineering Economics\")",
+    "CALL read_record(\"C08\")",
+    "CALL read_record(\"F10\")",
+    "ANSWER: queueing theory"
+   ],
+   "qid": "train-01"
+  },
+  {
+   "question": "Which department does the instructor of Engineering Economics belong to?",
+   "answer": "Industrial Engineering",
+   "domain": "department",
+   "hops": 2,
+   "gold": [
+    "CALL search(\"Engineering Economics\")",
+    "CALL read_record(\"C08\")",
+    "CALL read_record(\"F10\")",
+    "ANSWER: Industrial Engineering"
+   ],
+   "qid": "train-02"
+  },
+  {
+   "question": "Which department does the principal investigator of the project Adaptive Robotics for Precision Agriculture belong to?",
+   "answer": "Computer Engineering",
+   "domain": "department",
+   "hops": 2,
+   "gold": [
+    "CALL search(\"Adaptive Robotics for Precision Agriculture\")",
+    "CALL read_record(\"P03\")",
+    "CALL read_record(\"F09\")",
+    "ANSWER: Computer Engineering"
+   ],
+   "qid": "train-03"
+  },
+  {
+   "question": "What is the research area of the instructor of Quantum Mechanics?",
+   "answer": "astroparticle physics",
+   "domain": "research_area",
+   "hops": 2,
+   "gold": [
+    "CALL search(\"Quantum Mechanics\")",
+    "CALL read_record(\"C02\")",
+    "CALL read_record(\"F03\")",
+    "ANSWER: astroparticle physics"
+   ],
+   "qid": "train-04"
+  },
+  {
+   "question": "Who is the instructor of the course Linear Algebra?",
+   "answer": "Ingrid Tanaka",
+   "domain": "person",
+   "hops": 1,
+   "gold": [
+    "CALL search(\"Linear Algebra\")",
+    "CALL read_record(\"C06\")",
+    "ANSWER: Ingrid Tanaka"
+   ],
+   "qid": "train-05"
+  },
+  {
+   "question": "What is the office of Baran Novak?",
+   "answer": "F-375",
+   "domain": "office",
+   "hops": 1,
+   "gold": [
+    "CALL search(\"Baran Novak\")",
+    "CALL read_record(\"F06\")",
+    "ANSWER: F-375"
+   ],
+   "qid": "train-06"
+  },
+  {
+   "question": "What is the research area of the instructor of Statistical Physics?",
+   "answer": "astroparticle physics",
+   "domain": "research_area",
+   "hops": 2,
+   "gold": [
+    "CALL search(\"Statistical Physics\")",
+    "CALL read_record(\"C03\")",
+    "CALL read_record(\"F03\")",
+    "ANSWER: astroparticle physics"
+   ],
+   "qid": "train-07"
+  },
+  {
+   "question": "What is the research area of Sofia Haddad?",
+   "answer": "power electronics",
+   "domain": "research_area",
+   "hops": 1,
+   "gold": [
+    "CALL search(\"Sofia Haddad\")",
+    "CALL read_record(\"F01\")",
+    "ANSWER: power electronics"
+   ],
+   "qid": "train-08"
+  },
+  {
+   "question": "Which department does the instructor of Biochemistry belong to?",
+   "answer": "Molecular Biology",
+   "domain": "department",
+   "hops": 2,
+   "gold": [
+    "CALL search(\"Biochemistry\")",
+    "CALL read_record(\"C10\")",
+    "CALL read_record(\"F06\")",
+    "ANSWER: Molecular Biology"
+   ],
+   "qid": "train-09"
+  },
+  {
+   "question": "Who is the instructor of the course Database Systems?",
+   "answer": "Elif Karaca",
+   "domain": "person",
+   "hops": 1,
+   "gold": [
+    "CALL search(\"Database Systems\")",
+    "CALL read_record(\"C05\")",
+    "ANSWER: Elif Karaca"
+   ],
+   "qid": "train-10"
+  },
+  {
+   "question": "Which department does the principal investigator of the project Drought-Resistant Wheat through Gene Screening belong to?",
+   "answer": "Molecular Biology",
+   "domain": "department",
+   "hops": 2,
+   "gold": [
+    "CALL search(\"Drought-Resistant Wheat through Gene Screening\")",
+    "CALL read_record(\"P05\")",
+    "CALL read_record(\"F06\")",
+    "ANSWER: Molecular Biology"
+   ],
+   "qid": "train-11"
+  },
+  {
+   "question": "Which department does Ingrid Tanaka belong to?",
+   "answer": "Mathematics",
+   "domain": "department",
+   "hops": 1,
+   "gold": [
+    "CALL search(\"Ingrid Tanaka\")",
+    "CALL read_record(\"F04\")",
+    "ANSWER: Mathematics"
+   ],
+   "qid": "train-12"
+  },
+  {
+   "question": "What is the research area of the principal investigator of the project Adaptive Robotics for Precision Agriculture?",
+   "answer": "distributed systems",
+   "domain": "research_area",
+   "hops": 2,
+   "gold": [
+    "CALL search(\"Adaptive Robotics for Precision Agriculture\")",
+    "CALL read_record(\"P03\")",
+    "CALL read_record(\"F09\")",
+    "ANSWER: distributed systems"
+   ],
+   "qid": "train-13"
+  },
+  {
+   "question": "What is the office of Elif Karaca?",
+   "answer": "A-279",
+   "domain": "office",
+   "hops": 1,
+   "gold": [
+    "CALL search(\"Elif Karaca\")",
+    "CALL read_record(\"F09\")",
+    "ANSWER: A-279"
+   ],
+   "qid": "train-14"
+  },
+  {
+   "question": "What is the research area of the principal investigator of the project Drought-Resistant Wheat through Gene Screening?",
+   "answer": "synthetic biology",
+   "domain": "research_area",
+   "hops": 2,
+   "gold": [
+    "CALL search(\"Drought-Resistant Wheat through Gene Screening\")",
+    "CALL read_record(\"P05\")",
+    "CALL read_record(\"F06\")",
+    "ANSWER: synthetic biology"
+   ],
+   "qid": "train-15"
+  },
+  {
+   "question": "Who is the instructor of the course Real Analysis?",
+   "answer": "Ingrid Tanaka",
+   "domain": "person",
+   "hops": 1,
+   "gold": [
+    "CALL search(\"Real Analysis\")",
+    "CALL read_record(\"C04\")",
+    "ANSWER: Ingrid Tanaka"
+   ],
+   "qid": "train-16"
+  },
+  {
+   "question": "Who is the instructor of the course Operations Research?",
+   "answer": "Leila Petrakis",
+   "domain": "person",
+   "hops": 1,
+   "gold": [
+    "CALL search(\"Operations Research\")",
+    "CALL read_record(\"C01\")",
+    "ANSWER: Leila Petrakis"
+   ],
+   "qid": "train-17"
+  },
+  {
+   "question": "Which department does the instructor of Quantum Mechanics belong to?",
+   "answer": "Physics",
+   "domain": "department",
+   "hops": 2,
+   "gold": [
+    "CALL search(\"Quantum Mechanics\")",
+    "CALL read_record(\"C02\")",
+    "CALL read_record(\"F03\")",
+    "ANSWER: Physics"
+   ],
+   "qid": "train-18"
+  },
+  {
+   "question": "What is the office of Ingrid Tanaka?",
+   "answer": "C-444",
+   "domain": "office",
+   "hops": 1,
+   "gold": [
+    "CALL search(\"Ingrid Tanaka\")",
+    "CALL read_record(\"F04\")",
+    "ANSWER: C-444"
+   ],
+   "qid": "train-19"
+  },
+  {
+   "question": "What is the research area of the instructor of Operations Research?",
+   "answer": "queueing theory",
+   "domain": "research_area",
+   "hops": 2,
+   "gold": [
+    "CALL search(\"Operations Research\")",
+    "CALL read_record(\"C01\")",
+    "CALL read_record(\"F10\")",
+    "ANSWER: queueing theory"
+   ],
+   "qid": "train-20"
+  },
+  {
+   "question": "Which department does Leila Petrakis belong to?",
+   "answer": "Industrial Engineering",
+   "domain": "department",
+   "hops": 1,
+   "gold": [
+    "CALL search(\"Leila Petrakis\")",
+    "CALL read_record(\"F10\")",
+    "ANSWER: Industrial Engineering"
+   ],
+   "qid": "train-21"
+  },
+  {
+   "question": "Which agency funds the project Topological Methods for Climate Data?",
+   "answer": "Ministry of Industry",
+   "domain": "agency",
+   "hops": 1,
+   "gold": [
+    "CALL search(\"Topological Methods for Climate Data\")",
+    "CALL read_record(\"P02\")",
+    "ANSWER: Ministry of Industry"
+   ],
+   "qid": "train-22"
+  },
+  {
+   "question": "What is the research area of Helena Okafor?",
+   "answer": "astroparticle physics",
+   "domain": "research_area",
+   "hops": 1,
+   "gold": [
+    "CALL search(\"Helena Okafor\")",
+    "CALL read_record(\"F03\")",
+    "ANSWER: astroparticle physics"
+   ],
+   "qid": "train-23"
+  },
+  {
+   "question": "How many credits is the course Engineering Economics?",
+   "answer": "3",
+   "domain": "credits",
+   "hops": 1,
+   "gold": [
+    "CALL search(\"Engineering Economics\")",
+    "CALL read_record(\"C08\")",
+    "ANSWER: 3"
+   ],
+   "qid": "train-24"
+  },
+  {
+   "question": "In which year did the project Quantum Sensors for Earthquake Early Warning start?",
+   "answer": "2021",
+   "domain": "year",
+   "hops": 1,
+   "gold": [
+    "CALL search(\"Quantum Sensors for Earthquake Early Warning\")",
+    "CALL read_record(\"P04\")",
+    "ANSWER: 2021"
+   ],
+   "qid": "train-25"
+  },
+  {
+   "question": "How many credits is the course Operations Research?",
+   "answer": "3",
+   "domain": "credits",
+   "hops": 1,
+   "gold": [
+    "CALL search(\"Operations Research\")",
+    "CALL read_record(\"C01\")",
+    "ANSWER: 3"
+   ],
+   "qid": "train-26"
+  },
+  {
+   "question": "How many credits is the course Machine Learning?",
+   "answer": "3",
+   "domain": "credits",
+   "hops": 1,
+   "gold": [
+    "CALL search(\"Machine Learning\")",
+    "CALL read_record(\"C09\")",
+    "ANSWER: 3"
+   ],
+   "qid": "train-27"
+  },
+  {
+   "question": "How many credits is the course Control Systems?",
+   "answer": "4",
+   "domain": "credits",
+   "hops": 1,
+   "gold": [
+    "CALL search(\"Control Systems\")",
+    "CALL read_record(\"C07\")",
+    "ANSWER: 4"
+   ],
+   "qid": "train-28"
+  },
+  {
+   "question": "What is the research area of the instructor of Real Analysis?",
+   "answer": "numerical analysis",
+   "domain": "research_area",
+   "hops": 2,
+   "gold": [
+    "CALL search(\"Real Analysis\")",
+    "CALL read_record(\"C04\")",
+    "CALL read_record(\"F04\")",
+    "ANSWER: numerical analysis"
+   ],
+   "qid": "train-29"
+  },
+  {
+   "question": "Which department does Tomas Whitlock belong to?",
+   "answer": "Mathematics",
+   "domain": "department",
+   "hops": 1,
+   "gold": [
+    "CALL search(\"Tomas Whitlock\")",
+    "CALL read_record(\"F02\")",
+    "ANSWER: Mathematics"
+   ],
+   "qid": "train-30"
+  }
+ ],
+ "test": [
+  {
+   "question": "What is the office of the instructor of Quantum Mechanics?",
+   "answer": "B-467",
+   "domain": "office",
+   "hops": 2,
+   "gold": [
+    "CALL search(\"Quantum Mechanics\")",
+    "CALL read_record(\"C02\")",
+    "CALL read_record(\"F03\")",
+    "ANSWER: B-467"
+   ],
+   "qid": "test-01"
+  },
+  {
+   "question": "Which department does Elif Karaca belong to?",
+   "answer": "Computer Engineering",
+   "domain": "department",
+   "hops": 1,
+   "gold": [
+    "CALL search(\"Elif Karaca\")",
+    "CALL read_record(\"F09\")",
+    "ANSWER: Computer Engineering"
+   ],
+   "qid": "test-02"
+  },
+  {
+   "question": "Who is the principal investigator of the project Adaptive Robotics for Precision Agriculture?",
+   "answer": "Elif Karaca",
+   "domain": "person",
+   "hops": 1,
+   "gold": [
+    "CALL search(\"Adaptive Robotics for Precision Agriculture\")",
+    "CALL read_record(\"P03\")",
+    "ANSWER: Elif Karaca"
+   ],
+   "qid": "test-03"
+  },
+  {
+   "question": "In which year did the project Topological Methods for Climate Data start?",
+   "answer": "2024",
+   "domain": "year",
+   "hops": 1,
+   "gold": [
+    "CALL search(\"Topological Methods for Climate Data\")",
+    "CALL read_record(\"P02\")",
+    "ANSWER: 2024"
+   ],
+   "qid": "test-04"
+  },
+  {
+   "question": "In which semester is the course Operations Research offered?",
+   "answer": "Fall",
+   "domain": "semester",
+   "hops": 1,
+   "gold": [
+    "CALL search(\"Operations Research\")",
+    "CALL read_record(\"C01\")",
+    "ANSWER: Fall"
+   ],
+   "qid": "test-05"
+  },
+  {
+   "question": "What is the office of the instructor of Machine Learning?",
+   "answer": "A-279",
+   "domain": "office",
+   "hops": 2,
+   "gold": [
+    "CALL search(\"Machine Learning\")",
+    "CALL read_record(\"C09\")",
+    "CALL read_record(\"F09\")",
+    "ANSWER: A-279"
+   ],
+   "qid": "test-06"
+  },
+  {
+   "question": "What is the research area of the principal investigator of the project Smart Scheduling of Urban Bus Fleets?",
+   "answer": "queueing theory",
+   "domain": "research_area",
+   "hops": 2,
+   "gold": [
+    "CALL search(\"Smart Scheduling of Urban Bus Fleets\")",
+    "CALL read_record(\"P01\")",
+    "CALL read_record(\"F10\")",
+    "ANSWER: queueing theory"
+   ],
+   "qid": "test-07"
+  },
+  {
+   "question": "What is the office of Helena Okafor?",
+   "answer": "B-467",
+   "domain": "office",
+   "hops": 1,
+   "gold": [
+    "CALL search(\"Helena Okafor\")",
+    "CALL read_record(\"F03\")",
+    "ANSWER: B-467"
+   ],
+   "qid": "test-08"
+  },
+  {
+   "question": "Which department does Baran Novak belong to?",
+   "answer": "Molecular Biology",
+   "domain": "department",
+   "hops": 1,
+   "gold": [
+    "CALL search(\"Baran Novak\")",
+    "CALL read_record(\"F06\")",
+    "ANSWER: Molecular Biology"
+   ],
+   "qid": "test-09"
+  },
+  {
+   "question": "Which department does the instructor of Statistical Physics belong to?",
+   "answer": "Physics",
+   "domain": "department",
+   "hops": 2,
+   "gold": [
+    "CALL search(\"Statistical Physics\")",
+    "CALL read_record(\"C03\")",
+    "CALL read_record(\"F03\")",
+    "ANSWER: Physics"
+   ],
+   "qid": "test-10"
+  },
+  {
+   "question": "Which agency funds the project Quantum Sensors for Earthquake Early Warning?",
+   "answer": "Marmara Development Agency",
+   "domain": "agency",
+   "hops": 1,
+   "gold": [
+    "CALL search(\"Quantum Sensors for Earthquake Early Warning\")",
+    "CALL read_record(\"P04\")",
+    "ANSWER: Marmara Development Agency"
+   ],
+   "qid": "test-11"
+  },
+  {
+   "question": "What is the research area of Leila Petrakis?",
+   "answer": "queueing theory",
+   "domain": "research_area",
+   "hops": 1,
+   "gold": [
+    "CALL search(\"Leila Petrakis\")",
+    "CALL read_record(\"F10\")",
+    "ANSWER: queueing theory"
+   ],
+   "qid": "test-12"
+  },
+  {
+   "question": "What is the office of the instructor of Engineering Economics?",
+   "answer": "E-219",
+   "domain": "office",
+   "hops": 2,
+   "gold": [
+    "CALL search(\"Engineering Economics\")",
+    "CALL read_record(\"C08\")",
+    "CALL read_record(\"F10\")",
+    "ANSWER: E-219"
+   ],
+   "qid": "test-13"
+  },
+  {
+   "question": "What is the office of Noor Aydemir?",
+   "answer": "D-474",
+   "domain": "office",
+   "hops": 1,
+   "gold": [
+    "CALL search(\"Noor Aydemir\")",
+    "CALL read_record(\"F07\")",
+    "ANSWER: D-474"
+   ],
+   "qid": "test-14"
+  },
+  {
+   "question": "What is the research area of the principal investigator of the project Quantum Sensors for Earthquake Early Warning?",
+   "answer": "astroparticle physics",
+   "domain": "research_area",
+   "hops": 2,
+   "gold": [
+    "CALL search(\"Quantum Sensors for Earthquake Early Warning\")",
+    "CALL read_record(\"P04\")",
+    "CALL read_record(\"F03\")",
+    "ANSWER: astroparticle physics"
+   ],
+   "qid": "test-15"
+  },
+  {
+   "question": "Which department does Yuki Demirtas belong to?",
+   "answer": "Electrical Engineering",
+   "domain": "department",
+   "hops": 1,
+   "gold": [
+    "CALL search(\"Yuki Demirtas\")",
+    "CALL read_record(\"F05\")",
+    "ANSWER: Electrical Engineering"
+   ],
+   "qid": "test-16"
+  },
+  {
+   "question": "What is the research area of Marcus Lindqvist?",
+   "answer": "genome editing",
+   "domain": "research_area",
+   "hops": 1,
+   "gold": [
+    "CALL search(\"Marcus Lindqvist\")",
+    "CALL read_record(\"F08\")",
+    "ANSWER: genome editing"
+   ],
+   "qid": "test-17"
+  },
+  {
+   "question": "Who is the principal investigator of the project Topological Methods for Climate Data?",
+   "answer": "Tomas Whitlock",
+   "domain": "person",
+   "hops": 1,
+   "gold": [
+    "CALL search(\"Topological Methods for Climate Data\")",
+    "CALL read_record(\"P02\")",
+    "ANSWER: Tomas Whitlock"
+   ],
+   "qid": "test-18"
+  },
+  {
+   "question": "Which department does the instructor of Linear Algebra belong to?",
+   "answer": "Mathematics",
+   "domain": "department",
+   "hops": 2,
+   "gold": [
+    "CALL search(\"Linear Algebra\")",
+    "CALL read_record(\"C06\")",
+    "CALL read_record(\"F04\")",
+    "ANSWER: Mathematics"
+   ],
+   "qid": "test-19"
+  },
+  {
+   "question": "What is the office of the instructor of Database Systems?",
+   "answer": "A-279",
+   "domain": "office",
+   "hops": 2,
+   "gold": [
+    "CALL search(\"Database Systems\")",
+    "CALL read_record(\"C05\")",
+    "CALL read_record(\"F09\")",
+    "ANSWER: A-279"
+   ],
+   "qid": "test-20"
+  }
+ ]
+}
